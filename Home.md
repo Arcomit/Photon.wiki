@@ -1,1 +1,1 @@
-Welcome to the Photon wiki!
+欢迎来到光子Wiki！
